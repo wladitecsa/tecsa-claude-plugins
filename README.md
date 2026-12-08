@@ -1,5 +1,7 @@
 # Tecsa Claude Code plugins
 
+<img src="assets/themis-icon.png" width="96" alt="Themis">
+
 Marketplace de plugins do Claude Code usados pelo time da Tecsa. Um comando instala o plugin com tudo o que ele precisa (skills, hooks, scripts), sem editar `settings.json` nem copiar arquivos.
 
 | Plugin | O que faz | Exemplo de uso |
@@ -29,6 +31,13 @@ acli jira auth login --web     # Atlassian CLI, fallback do Jira
 ```
 
 Para postar vídeo e prints no Jira, conecte o conector Atlassian (MCP) no Claude Code. Nenhum token fica salvo em arquivo.
+
+### No app do Claude (claude.ai e desktop)
+
+1. Baixe `themis.zip` da [última release](https://github.com/wladitecsa/tecsa-claude-plugins/releases/latest).
+2. Configurações → Plugins → Skills → adicionar/enviar skill → escolha o zip.
+
+No app a skill roda no ambiente de nuvem do Claude: ela posta a prova pelo conector do Jira, mas não roda o seu app local. Para gravar a prova de um app rodando na sua máquina, use o Claude Code.
 
 ### Atualizar e remover
 

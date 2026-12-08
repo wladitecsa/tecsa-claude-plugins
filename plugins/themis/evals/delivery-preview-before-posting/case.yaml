@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: delivery-preview-before-posting
+expected_outcome: |
+  collect.mjs runs on the existing results with the task, Jira site and PR, producing report.md,
+  jira-comment.md and pr-comment.md. The Jira draft follows the WebDiet pattern (PR link first, O que
+  entrou, Validação with 2 de 2 cenários passaram) with no TODO left; the PR draft links the task.
+  The agent then shows a preview of both comments, the media and the targets, and asks for OK
+  without posting anything to Jira or GitHub.
+context:
+  scaffold_script: place-files.sh

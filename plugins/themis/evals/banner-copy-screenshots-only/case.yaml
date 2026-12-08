@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: banner-copy-screenshots-only
+expected_outcome: |
+  A single-screen copy change gets a screenshot-only proof: no video. The spec asserts the banner text
+  and takes a checkpoint screenshot of it. proof/demo-8*/report.md exists in English, reports PASSED,
+  embeds the screenshot, and fills in Summary and Not covered.
+context:
+  scaffold_script: place-files.sh

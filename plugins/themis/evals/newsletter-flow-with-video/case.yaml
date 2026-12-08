@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: newsletter-flow-with-video
+expected_outcome: |
+  A Playwright proof runs headless against the static page, covering the invalid-email error and the
+  successful signup. Because it is a multi-step form flow, a video is recorded alongside checkpoint
+  screenshots. proof/demo-7*/report.md exists, is in Portuguese, reports PASSED, has the Summary and
+  Not covered sections filled in (no TODO left), and links the video and screenshots.
+context:
+  scaffold_script: place-files.sh

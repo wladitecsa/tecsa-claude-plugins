@@ -1,0 +1,4 @@
+interface:
+  display_name: "Themis"
+  short_description: "Proves a finished task end to end with video or screenshots and posts the proof on the Jira task and the PR"
+  default_prompt: "Use $themis to prove the finished task works: run an end-to-end test of the feature, record video or screenshots, write the proof report, and after my OK post it on the Jira task and the PR."

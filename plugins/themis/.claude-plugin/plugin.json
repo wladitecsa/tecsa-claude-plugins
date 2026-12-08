@@ -1,0 +1,10 @@
+{
+  "name": "themis",
+  "displayName": "Themis",
+  "version": "2.0.0",
+  "description": "Homologation proof for finished tasks: runs an end-to-end test of the feature, records video and screenshots, and after your OK posts the proof on the Jira task and the GitHub PR.",
+  "author": { "name": "Tecsa Group" },
+  "repository": "https://github.com/wladitecsa/tecsa-claude-plugins",
+  "license": "MIT",
+  "keywords": ["homologation", "e2e", "playwright", "jira", "proof", "qa"]
+}

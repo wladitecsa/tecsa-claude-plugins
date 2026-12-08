@@ -1,0 +1,13 @@
+{
+  "name": "tecsa",
+  "description": "Tecsa Group plugins for Claude Code.",
+  "owner": { "name": "Tecsa Group" },
+  "plugins": [
+    {
+      "name": "themis",
+      "source": "./plugins/themis",
+      "description": "Homologation proof for finished tasks: e2e test with video and screenshots, posted on the Jira task and the PR after your OK.",
+      "category": "quality"
+    }
+  ]
+}
